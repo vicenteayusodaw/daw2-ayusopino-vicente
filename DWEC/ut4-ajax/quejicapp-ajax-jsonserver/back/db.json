@@ -1,0 +1,182 @@
+{
+  "usuarios": [
+    {
+      "id": 1,
+      "nombre": "Ana López",
+      "email": "usuario1@example.com",
+      "telefono": "600000001",
+      "edad": 21,
+      "rol": "Administrador"
+    },
+    {
+      "id": 2,
+      "nombre": "Carlos Ruiz",
+      "email": "usuario2@example.com",
+      "telefono": "600000002",
+      "edad": 22,
+      "rol": "Usuario"
+    },
+    {
+      "id": 3,
+      "nombre": "Elena Martín",
+      "email": "usuario3@example.com",
+      "telefono": "600000003",
+      "edad": 23,
+      "rol": "Usuario"
+    },
+    {
+      "id": 4,
+      "nombre": "Javier Pérez",
+      "email": "usuario4@example.com",
+      "telefono": "600000004",
+      "edad": 24,
+      "rol": "Usuario"
+    },
+    {
+      "id": 5,
+      "nombre": "Lucía García",
+      "email": "usuario5@example.com",
+      "telefono": "600000005",
+      "edad": 25,
+      "rol": "Usuario"
+    },
+    {
+      "id": 6,
+      "nombre": "Marcos Díaz",
+      "email": "usuario6@example.com",
+      "telefono": "600000006",
+      "edad": 26,
+      "rol": "Usuario"
+    },
+    {
+      "id": 7,
+      "nombre": "Sofía Torres",
+      "email": "usuario7@example.com",
+      "telefono": "600000007",
+      "edad": 27,
+      "rol": "Usuario"
+    }
+  ],
+  "quejas": [
+    {
+      "id": 1,
+      "titulo": "Ruido en la oficina",
+      "descripcion": "Queja ficticia de ejemplo: Ruido en la oficina.",
+      "categoria": "Atención al cliente",
+      "prioridad": 1,
+      "estado": "pendiente",
+      "usuarioId": 1,
+      "fechaCreacion": "2026-11-11"
+    },
+    {
+      "id": 2,
+      "titulo": "Error en factura",
+      "descripcion": "Queja ficticia de ejemplo: Error en factura.",
+      "categoria": "Facturación",
+      "prioridad": 2,
+      "estado": "revision",
+      "usuarioId": 2,
+      "fechaCreacion": "2026-11-12"
+    },
+    {
+      "id": 3,
+      "titulo": "Retraso de entrega",
+      "descripcion": "Queja ficticia de ejemplo: Retraso de entrega.",
+      "categoria": "Calidad del producto",
+      "prioridad": 3,
+      "estado": "progreso",
+      "usuarioId": 3,
+      "fechaCreacion": "2026-11-13"
+    },
+    {
+      "id": 4,
+      "titulo": "Atención telefónica",
+      "descripcion": "Queja ficticia de ejemplo: Atención telefónica.",
+      "categoria": "Otros",
+      "prioridad": 4,
+      "estado": "resuelta",
+      "usuarioId": 4,
+      "fechaCreacion": "2026-11-14"
+    },
+    {
+      "id": 5,
+      "titulo": "Producto defectuoso",
+      "descripcion": "Queja ficticia de ejemplo: Producto defectuoso.",
+      "categoria": "Atención al cliente",
+      "prioridad": 5,
+      "estado": "pendiente",
+      "usuarioId": 5,
+      "fechaCreacion": "2026-11-15"
+    },
+    {
+      "id": 6,
+      "titulo": "Acceso a la plataforma",
+      "descripcion": "Queja ficticia de ejemplo: Acceso a la plataforma.",
+      "categoria": "Facturación",
+      "prioridad": 1,
+      "estado": "revision",
+      "usuarioId": 1,
+      "fechaCreacion": "2026-11-16"
+    },
+    {
+      "id": 7,
+      "titulo": "Cobro incorrecto",
+      "descripcion": "Queja ficticia de ejemplo: Cobro incorrecto.",
+      "categoria": "Calidad del producto",
+      "prioridad": 2,
+      "estado": "progreso",
+      "usuarioId": 2,
+      "fechaCreacion": "2026-11-17"
+    },
+    {
+      "id": 8,
+      "titulo": "Problema de conexión",
+      "descripcion": "Queja ficticia de ejemplo: Problema de conexión.",
+      "categoria": "Otros",
+      "prioridad": 3,
+      "estado": "resuelta",
+      "usuarioId": 3,
+      "fechaCreacion": "2026-11-18"
+    },
+    {
+      "id": 9,
+      "titulo": "Limpieza de instalaciones",
+      "descripcion": "Queja ficticia de ejemplo: Limpieza de instalaciones.",
+      "categoria": "Atención al cliente",
+      "prioridad": 4,
+      "estado": "pendiente",
+      "usuarioId": 4,
+      "fechaCreacion": "2026-11-19"
+    },
+    {
+      "id": 10,
+      "titulo": "Demora en respuesta",
+      "descripcion": "Queja ficticia de ejemplo: Demora en respuesta.",
+      "categoria": "Facturación",
+      "prioridad": 5,
+      "estado": "revision",
+      "usuarioId": 5,
+      "fechaCreacion": "2026-11-20"
+    },
+    {
+      "id": 11,
+      "titulo": "Solicitud sin atender",
+      "descripcion": "Queja ficticia de ejemplo: Solicitud sin atender.",
+      "categoria": "Calidad del producto",
+      "prioridad": 1,
+      "estado": "progreso",
+      "usuarioId": 1,
+      "fechaCreacion": "2026-11-21"
+    },
+    {
+      "id": 12,
+      "titulo": "Fallo de iluminación",
+      "descripcion": "Queja ficticia de ejemplo: Fallo de iluminación.",
+      "categoria": "Otros",
+      "prioridad": 2,
+      "estado": "resuelta",
+      "usuarioId": 2,
+      "fechaCreacion": "2026-11-22"
+    }
+  ]
+}

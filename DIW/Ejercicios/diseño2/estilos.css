@@ -1,0 +1,74 @@
+/* diseño para pantalla */
+
+@media screen {
+
+    body {
+        margin: 0;
+        display: grid;
+        grid-template-columns: 25% 75%;
+        font-family: Arial;
+    }
+
+    header {
+        grid-column: 1 / 3;
+        background-color: lightblue;
+        text-align: center;
+        padding: 20px;
+    }
+
+    nav {
+        background-color: lightgray;
+        padding: 20px;
+        min-height: 400px;
+    }
+
+    main {
+        padding: 20px;
+        background-color: beige;
+    }
+
+    footer {
+        grid-column: 1 / 3;
+        background-color: lightblue;
+        text-align: center;
+        padding: 10px;
+    }
+
+}
+
+
+/* diseño para imprimir */
+
+@media print {
+
+    body {
+        display: flex;
+        flex-direction: column;
+        font-family: Arial;
+        color: black;
+        background-color: white;
+    }
+
+    header {
+        order: 1;
+        text-align: left;
+        border-bottom: 2px solid black;
+    }
+
+    nav {
+        display: none;
+    }
+
+    main {
+        order: 2;
+        padding: 10px;
+    }
+
+    footer {
+        order: 3;
+        text-align: right;
+        border-top: 1px solid black;
+        font-size: 12px;
+    }
+
+}

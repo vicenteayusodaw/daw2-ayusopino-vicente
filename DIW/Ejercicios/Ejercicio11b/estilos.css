@@ -1,0 +1,29 @@
+
+/* estilo del menú */
+.menu {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    background-color: #333;
+}
+
+/* estilo de las opciones */
+.menu a {
+    color: white;
+    text-decoration: none;
+    padding: 20px;
+    text-align: center;
+}
+
+/* efecto al pasar el ratón */
+.menu a:hover {
+    background-color: #555;
+}
+
+/* para pantallas menores de 600px */
+@media screen and (max-width: 600px) {
+    .menu {
+        flex-direction: column;
+    }
+}
+    

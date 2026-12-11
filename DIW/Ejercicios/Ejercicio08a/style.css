@@ -1,0 +1,11 @@
+th {
+    background-color: red;
+}
+
+tbody{
+    background-color: yellow;
+}
+
+tfoot {
+    background-color: blue;
+}

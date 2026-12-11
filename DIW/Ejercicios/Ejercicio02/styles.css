@@ -1,0 +1,38 @@
+body {
+    margin: 0;
+}
+
+header {
+    height: 100px;
+    background-color: aqua;
+    border: 1px solid black;
+    text-align: center;
+}
+
+aside {
+    float: left;
+    width: 20%;
+    height: 700px;
+    background-color: yellow;
+    border: 1px solid black;
+    text-align: center;
+    line-height: 700px;
+}
+
+main {
+    float: left;
+    width: calc(79.8% - 2px);
+    height: 700px;
+    background-color: chartreuse;
+    border: 1px solid black;
+    text-align: center;
+    line-height: 700px;
+}
+
+footer {
+    clear: both;
+    height: 100px;
+    background-color: cornflowerblue;
+    border: 1px solid black;
+    text-align: center;
+}

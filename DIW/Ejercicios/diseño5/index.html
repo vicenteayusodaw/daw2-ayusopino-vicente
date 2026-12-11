@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="author" content="Vicente Ayuso Pino">
+    <meta name="description" content="Página dedicada al mundo de los videojuegos">
+    <meta name="robots" content="noindex, nofollow">
+
+    <title>Mi Mundo Gamer</title>
+
+    <!-- bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background-color: #eeeeee;
+        }
+
+        header {
+            background-color: #222;
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .caja {
+            background-color: #333;
+            color: white;
+            padding: 25px;
+            margin-top: 15px;
+            text-align: center;
+        }
+
+        .destacado {
+            background-color: #6c2bd9;
+        }
+
+        footer {
+            background-color: #222;
+            color: white;
+            padding: 20px;
+            margin-top: 30px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- cabecera -->
+    <header>
+        <h1>MI MUNDO GAMER</h1>
+        <p>Todo sobre videojuegos</p>
+    </header>
+
+    <div class="container">
+
+        <!-- ejemplo de offset -->
+        <h2 class="text-center mt-4">Nuestros juegos</h2>
+
+        <div class="row">
+            <div class="col-8 offset-2 caja destacado">
+                Juego destacado
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-6 offset-6 caja">
+                Juegos de aventura
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-6 offset-0 caja">
+                Juegos de deportes
+            </div>
+        </div>
+
+        <!-- ejemplo de reordenacion -->
+        <h2 class="text-center mt-5">Categorías</h2>
+
+        <div class="row">
+            <div class="col-md order-md-2 caja">
+                Acción
+            </div>
+
+            <div class="col-md order-md-3 caja">
+                Deportes
+            </div>
+
+            <div class="col-md order-md-1 caja">
+                Aventura
+            </div>
+        </div>
+
+        <!-- ejemplo de block y none -->
+        <h2 class="text-center mt-5">Contenido según la pantalla</h2>
+
+        <div class="caja d-block d-md-none">
+            Estás viendo la versión para móvil
+        </div>
+
+        <div class="caja d-none d-md-block">
+            Estás viendo la versión para ordenador o tablet
+        </div>
+
+    </div>
+
+    <!-- pie de pagina -->
+    <footer>
+        <p>Mi Mundo Gamer - 2026</p>
+    </footer>
+
+    <!-- bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

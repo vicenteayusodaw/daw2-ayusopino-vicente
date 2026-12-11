@@ -1,0 +1,136 @@
+@font-face {
+    font-family: 'Lemon Milk';
+    src: url('../fuentes/LemonMilk-Regular.otf') format('opentype');
+}
+
+@font-face {
+    font-family: 'Roboto Light';
+    src: url('../fuentes/Roboto-Light.otf') format('opentype');
+}
+
+@font-face {
+    font-family: 'Roboto Medium';
+    src: url('../fuentes/Roboto-Medium.otf') format('opentype');
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    background-color: #ffffff;
+    font-family: 'Roboto Light', sans-serif;
+}
+
+#cabeceraSeccion {
+    position: relative;
+    height: 60px;
+    padding: 0 20px;
+    background-color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 2px solid lightgray;
+    flex-shrink: 0;
+}
+
+.tituloCabecera, #cabeceraSeccion p {
+    font-family: 'Lemon Milk', sans-serif;
+    color: #111111;
+    font-weight: bold;
+    font-size: 20px;
+    letter-spacing: 3px;
+}
+
+#botonVolver {
+    display: flex;
+    align-items: center;
+}
+
+#botonVolver img {
+    height: 50px;
+    width: auto;
+    object-fit: contain;
+}
+
+#menuNavegacion {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.enlaceMenu {
+    display: flex;
+    align-items: center;
+}
+
+.iconoMenu {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+}
+
+#buscadorCabeza {
+    font-family: 'Roboto Light', sans-serif;
+    padding: 6px 12px;
+    border: 1px solid #6b6b6b;
+    border-radius: 0;
+    outline: none;
+    background-color: #ffffff;
+    color: #111111;
+    font-size: 13px;
+}
+
+#contenedorTarjetas {
+    flex: 1;
+    display: flex;
+    overflow: hidden;
+    background-color: #ffffff;
+}
+
+.tarjetaBase {
+    position: relative;
+    width: 50%;
+    height: 100%;
+    overflow: hidden;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.tarjetaBase a {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.imagenTarjeta {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.tarjetaBase:hover {
+    transform: scale(1.03);
+}
+
+#piePagina {
+    padding: 12px;
+    background-color: #111111;
+    color: #ffffff;
+    text-align: center;
+    border-top: 2px solid #6b6b6b;
+    flex-shrink: 0;
+}
+
+.textoPie, #piePagina p {
+    font-family: 'Roboto Light', sans-serif;
+    color: #ffffff;
+    font-size: 13px;
+    letter-spacing: 1px;
+}

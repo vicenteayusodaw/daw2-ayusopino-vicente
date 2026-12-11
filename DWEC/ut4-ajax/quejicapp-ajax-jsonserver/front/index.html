@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Quejicapp | Gestión de quejas</title>
+    <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <!-- Menú lateral: fijo en escritorio y desplegable en móviles -->
+    <div class="aplicacion">
+        <aside class="offcanvas-lg offcanvas-start lateral" tabindex="-1" id="menu" aria-label="Menú principal">
+            <div class="marca">
+                <a class="navbar-brand" href="#cuadro_mandos" data-pagina="cuadro_mandos">
+                    <img src="img/logo.svg" alt="">Quejicapp
+                </a>
+                <button class="btn-close btn-close-white d-lg-none" type="button" data-bs-dismiss="offcanvas" data-bs-target="#menu" aria-label="Cerrar menú"></button>
+            </div>
+            <p class="marca-subtitulo">Panel de gestión</p>
+            <nav class="navbar-nav" aria-label="Navegación principal">
+                <span class="grupo-menu">GENERAL</span>
+                <a class="nav-link" href="#cuadro_mandos" data-pagina="cuadro_mandos"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>Inicio</a>
+                <a class="nav-link" href="#quejas" data-pagina="quejas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v13H9l-5 4z"/><path d="M8 9h8M8 13h5"/></svg>Quejas</a>
+                <a class="nav-link" href="#usuarios" data-pagina="usuarios"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3"/><path d="M5 21v-2a7 7 0 0 1 14 0v2"/></svg>Usuarios</a>
+                <span class="grupo-menu">LISTADOS</span>
+                <a class="nav-link subenlace" href="#quejas-alfabetico" data-pagina="quejas-alfabetico">Quejas por letra</a>
+                <a class="nav-link subenlace" href="#quejas-prioridad" data-pagina="quejas-prioridad">Quejas por prioridad</a>
+                <a class="nav-link subenlace" href="#usuarios-alfabetico" data-pagina="usuarios-alfabetico">Usuarios por letra</a>
+                <a class="nav-link subenlace" href="#usuarios-rol" data-pagina="usuarios-rol">Usuarios por rol</a>
+            </nav>
+            <div class="lateral-pie">DWEC <span>·</span> 2º DAW</div>
+        </aside>
+
+        <!-- Cabecera común y zona donde se cargan las páginas -->
+        <div class="contenido">
+            <header id="cabecera" class="barra-superior">
+                <div class="d-flex align-items-center gap-3">
+                    <button class="btn btn-outline-secondary d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#menu" aria-controls="menu" aria-label="Abrir menú">☰</button>
+                    <span class="etiqueta-cabecera">Área de trabajo</span>
+                </div>
+                <div class="d-flex align-items-center gap-3 flex-wrap">
+                    <span id="nombreSesion" class="nombre-sesion"></span>
+                    <button id="cerrarSesion" class="btn btn-sm btn-outline-secondary d-none">Cerrar sesión</button>
+                </div>
+            </header>
+            <main>
+                <!-- Acceso provisional para probar la aplicación -->
+                <section id="inicioSesion" class="card mx-auto tarjeta-login" hidden>
+                    <div class="card-body p-4 p-md-5">
+                        <img src="img/logo.svg" alt="" width="56" height="56" class="mb-3">
+                        <h1 class="h3 mb-3">Iniciar sesión</h1>
+                        <p class="text-secondary">Acceso de demostración. Escribe tu nombre para probar la aplicación.</p>
+                        <form id="formLogin" novalidate>
+                            <label class="form-label" for="nombreLogin">Nombre</label>
+                            <input class="form-control" id="nombreLogin" required minlength="2">
+                            <p class="text-danger mt-2" id="errorLogin" role="alert"></p>
+                            <button class="btn btn-primary w-100">Entrar</button>
+                        </form>
+                    </div>
+                </section>
+                <div id="workspace"></div>
+            </main>
+            <footer>Quejicapp <span>·</span> Proyecto DWEC</footer>
+        </div>
+    </div>
+    <!-- Librerías y módulos de la aplicación -->
+    <script src="js/lib/jquery.min.js"></script>
+    <script src="js/lib/bootstrap.bundle.min.js"></script>
+    <script src="js/environment.js"></script>
+    <script src="js/app.js"></script>
+    <script type="module" src="js/quejicApp.mjs"></script>
+</body>
+</html>

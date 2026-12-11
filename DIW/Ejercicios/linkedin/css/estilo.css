@@ -1,0 +1,45 @@
+body {
+    background-color: #f4f2ee;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Foto de portada */
+.portada {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Foto de perfil */
+.foto-perfil {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    margin-top: -90px;
+    position: relative;
+}
+
+/* Botón flotante */
+.cmn-divfloat {
+    display: none;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 1000;
+}
+
+/* Adaptación a móviles */
+@media (max-width: 576px) {
+    .portada {
+        height: 120px;
+    }
+
+    .foto-perfil {
+        width: 100px;
+        height: 100px;
+        margin-top: -60px;
+    }
+}

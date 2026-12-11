@@ -1,0 +1,79 @@
+/* Reset basico */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: black;
+    color: white;
+    line-height: 1.6;
+}
+
+/* Encabezado y Navegacion con FLEXBOX */
+header {
+    background-color: black;
+    border-bottom: 3px solid darkorange;
+    padding: 15px 25px;
+}
+
+.menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: orange;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    color: orange;
+}
+
+/* Contenedor central */
+main {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 0 15px;
+}
+
+/* Pie de pagina */
+footer {
+    background-color: black;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    border-top: 1px solid gray;
+    font-size: 14px;
+    color: lightgray;
+}
+
+/* RESPONSIVE: Adaptacion a pantallas pequeñas */
+@media (max-width: 768px) {
+    .menu {
+        flex-direction: column;
+        gap: 15px;
+    }
+    .nav-links {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+}

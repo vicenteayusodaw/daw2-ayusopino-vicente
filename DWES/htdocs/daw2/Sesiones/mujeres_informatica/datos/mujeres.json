@@ -1,0 +1,42 @@
+[
+    {
+        "id": "1",
+        "nombre": "Ada Lovelace",
+        "aportacion": "Escribió un algoritmo para la máquina analítica de Charles Babbage y es considerada la primera programadora.",
+        "imagen": "ded21248c32c28fa.png",
+        "autor": "vicente",
+        "comentarios": []
+    },
+    {
+        "id": "2",
+        "nombre": "Grace Hopper",
+        "aportacion": "Fue pionera en la programación y participó en el desarrollo de uno de los primeros compiladores.",
+        "imagen": "ded21248c32c28fa.png",
+        "autor": "vicente",
+        "comentarios": []
+    },
+    {
+        "id": "3",
+        "nombre": "Hedy Lamarr",
+        "aportacion": "Contribuyó a desarrollar una técnica de salto de frecuencia que fue precursora de tecnologías inalámbricas.",
+        "imagen": "ded21248c32c28fa.png",
+        "autor": "vicente",
+        "comentarios": []
+    },
+    {
+        "id": "4",
+        "nombre": "Katherine Johnson",
+        "aportacion": "Realizó cálculos matemáticos fundamentales para las misiones espaciales de la NASA.",
+        "imagen": "ded21248c32c28fa.png",
+        "autor": "vicente",
+        "comentarios": []
+    },
+    {
+        "id": "5",
+        "nombre": "Margaret Hamilton",
+        "aportacion": "Dirigió el equipo de ingeniería de software que desarrolló el programa de vuelo del Apolo 11.",
+        "imagen": "ded21248c32c28fa.png",
+        "autor": "vicente",
+        "comentarios": []
+    }
+]

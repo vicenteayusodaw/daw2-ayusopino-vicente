@@ -1,0 +1,47 @@
+<section>
+        <div class="d-flex align-items-center justify-content-between flex-wrap gap-2 mb-3">
+            <h1 class="h3 mb-0">Gestión de quejas</h1>
+            <button id="nuevo" class="btn btn-primary" disabled>Nueva queja</button>
+        </div>
+        <div id="mensaje" role="alert"></div>
+        <div class="row mb-3"><div class="col-sm-4"><label for="orden" class="form-label">Orden por título</label><select id="orden" class="form-select"><option value="asc">Ascendente</option><option value="desc">Descendente</option></select></div></div>
+        <!-- tabla de resultados: las filas se rellenan con jQuery -->
+        <div class="table-responsive tabla"><table class="table table-hover align-middle">
+            <thead class="table-light"><tr><th>ID</th><th>Título</th><th>Categoría</th><th>Prioridad</th><th>Estado</th><th>Fecha</th><th>Usuario ID</th><th>Acciones</th></tr></thead>
+            <tbody id="filas"></tbody>
+        </table></div>
+        <div class="d-flex justify-content-between align-items-center flex-wrap gap-2">
+            <span id="paginaInfo"></span><div class="btn-group"><button id="anterior" disabled class="btn btn-outline-secondary">Anterior</button><button id="siguiente" disabled class="btn btn-outline-secondary">Siguiente</button></div>
+        </div>
+        <!-- campos del formulario que se trasladan al modal reutilizable -->
+        <div id="camposFormulario" hidden>
+            <label for="titulo" class="form-label">Título</label>
+            <input id="titulo" class="form-control mb-2" required minlength="3">
+            <label for="descripcion" class="form-label">Descripción</label>
+            <textarea id="descripcion" class="form-control mb-2" required minlength="10"></textarea>
+            <label for="categoria" class="form-label">Categoría</label>
+            <select id="categoria" class="form-select mb-2" required>
+                <option>Atención al cliente</option>
+                <option>Facturación</option>
+                <option>Calidad del producto</option>
+                <option>Otros</option>
+            </select>
+            <label for="prioridad" class="form-label">Prioridad (1 a 5)</label>
+            <div id="campoPrioridad" class="mb-2"></div>
+            <label for="estado" class="form-label">Estado</label>
+            <select id="estado" class="form-select mb-2">
+                <option value="pendiente">Pendiente</option>
+                <option value="revision">En revisión</option>
+                <option value="progreso">En progreso</option>
+                <option value="resuelta">Resuelta</option>
+            </select>
+            <label for="fechaCreacion" class="form-label">Fecha</label>
+            <input type="date" id="fechaCreacion" class="form-control mb-2" required>
+            <label for="usuarioId" class="form-label">Usuario</label>
+            <select id="usuarioId" class="form-select" required>
+            </select>
+        </div>
+        <!-- aquí se carga el modal común -->
+        <div id="contenedorModal"></div>
+    
+</section>

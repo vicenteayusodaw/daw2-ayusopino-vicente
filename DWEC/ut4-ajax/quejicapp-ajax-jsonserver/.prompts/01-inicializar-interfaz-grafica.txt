@@ -1,0 +1,33 @@
+**CONTEXTO**
+Estamos desarrollando quejicapp y en esta tarea vamos a centrarnos en implementar un mockup de la interfaz 
+grafica de la aplicacion. El punto de entrada sera el archivo front/index.html.
+
+La pagina principal de la aplicacion tendra las siguientes caracteristicas:
+- Tendra un topnavbar con
+    ++ El icono de la aplicacion en la parte izquierda.
+    ++ El nombre del usuario en la parte derecha que permitira desplegar el menu de usuario con las opciones de
+    cerrar sesion y cambiar el tema de colores de la aplicacion.
+
+- Un sidebar colapsable que puede ocultarse o reducirse solo a iconos cuando se estrecha la ventana. 
+Se dispondra de un icono (burguer icon) que permitira mostrar y ocultar el menu.
+
+- La parte central sera el area de trabajo donde se mostrara el contenido de las diferentes secciones,
+- Cuando se abra la pagina se mostrara un dashboard. El dashboard debera utilizar diferentes componentes para 
+recoger la informacion deseada.
+- Al hacer click en el icono de la aplicacion mostrara el dashboard
+
+**TAREA**
+1. Crea el archivo index.html con la estructura indicada.
+2. Crea temas de colores utilizando bootstrap y referencialos en el menu de usuario. De momento solo se debera
+poder cambiar de tema(oscuro y claro)
+3. Crea el menu de usuario a la derecha del topnavbar. Tiene que permitir cambiar el tema y mostrar la opcion
+de cerrar sesion. 
+4. Inserta las siguientes opciones en el menu: 
+    - Usuarios: redirigir a la pagina front/paginas/admin/Usuarios.html
+    - Quejas: debe redirigir a la pagina front/paginas/quejas.html
+    - Papelera: redirigir a la pagina front/paginas/papelera.html
+5. Genera un dashboard estatico que pueda usarse de referencia. Contendra como ejemplo un componente que mostrara 
+la evolucion de las quejas a lo largo del mes en curso en una grafica. Este componente no tiene que tener datos ni nada.
+Solo mostrar la informacion.
+
+Antes de tocar nada, muestra siempre un plan detallado que incluye diseños de pantalla.

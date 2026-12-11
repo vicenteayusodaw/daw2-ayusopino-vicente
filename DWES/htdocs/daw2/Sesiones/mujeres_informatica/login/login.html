@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar sesión - Mujeres en la Informática</title>
+    <link rel="stylesheet" href="../estilos.css">
+</head>
+<body class="pagina-login">
+<main class="login-contenedor">
+    <h1>Iniciar sesión</h1>
+    <?php if ($error !== ''): ?><p class="error"><?= htmlspecialchars($error) ?></p><?php endif; ?>
+    <form method="POST" action="login.php">
+        <label>Usuario
+            <input type="text" name="usuario" required value="<?= htmlspecialchars($usernameRecordado) ?>">
+        </label>
+        <label>Contraseña
+            <input type="password" name="contrasena" required>
+        </label>
+        <button type="submit" name="entrar" value="1">Entrar</button>
+        <button class="boton-secundario" type="submit" name="invitado" value="1" formnovalidate>Entrar como invitado</button>
+    </form>
+    <a href="../inicio.php">Volver al portal</a>
+</main>
+</body>
+</html>

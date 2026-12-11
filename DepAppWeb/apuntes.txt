@@ -1,0 +1,8 @@
+1. (esto entra seguro en el siguiente examen)
+Reservamos el puerto 22 para entrar por ssh a la red y el resto del mundo por el 80 y el 443
+cada servidor tendrá 2 redes: producción y gestión
+Monitorización -> uptime kuma
+(NO)Para ver los logs de Docker: docker exec -it apache bash -c 'ls -la /var/log/apache2 
+
+2. CORS
+Hacer peticiones fetch en nombre del usuario al servidor desde una pagina web 'a' a una pagina web 'b'

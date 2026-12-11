@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang=es>
+<head>
+    <meta charset=UTF-8 />
+    <meta name=viewport content='width=device-width, initial-scale=1.0' />
+    <title>Inicio</title>
+    <link rel=stylesheet href=./css/inicio.css />
+</head>
+<body>
+    <div>
+        <h1>Inicio</h1>
+		<p>Productos disponibles:</p>
+		<?php
+			foreach($productos as $producto)
+				echo htmlspecialchars($producto->id.'-'.$producto->nombre).'<br />';
+		?>
+    </div>
+</body>
+</html>

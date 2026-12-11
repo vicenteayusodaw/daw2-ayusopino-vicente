@@ -1,0 +1,13 @@
+<section>
+        <h1 class="h3 mb-3">Quejas por letra</h1>
+        <div id="mensaje" role="alert"></div>
+        <p>Selecciona la primera letra.</p><!-- botones para filtrar por la inicial -->
+        <div id="letras" class="d-flex flex-wrap gap-1 mb-3"></div>
+        <!-- tabla de resultados: las filas se rellenan con jQuery -->
+        <div class="table-responsive tabla"><table class="table table-hover align-middle">
+            <thead class="table-light"><tr><th>ID</th><th>Título</th><th>Categoría</th><th>Prioridad</th><th>Estado</th><th>Fecha</th></tr></thead>
+            <tbody id="filas"></tbody>
+        </table></div>
+        <p id="total"></p>
+    
+</section>

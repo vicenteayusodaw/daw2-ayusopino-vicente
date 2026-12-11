@@ -1,0 +1,50 @@
+
+table {
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 3px 10px;
+}
+
+td {
+    text-align: right;
+}
+
+td:first-child {
+    text-align: left;
+}
+
+#2008 {
+    background-color: lightgreen;
+}
+
+#non-current-assets {
+    font-weight: bold;
+}
+
+#current-assets {
+    font-weight: bold;
+}
+
+#equity {
+    font-weight: bold;
+}
+
+#non-current-liabilities {
+    font-weight: bold;
+}
+
+#current-liabilities {
+    font-weight: bold;
+}
+
+#total-assets {
+    color: blue;
+    font-weight: bold;
+}
+
+#financial-data {
+    color: blue;
+    font-weight: bold;
+}

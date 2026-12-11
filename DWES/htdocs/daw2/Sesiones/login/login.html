@@ -1,0 +1,57 @@
+<?php
+/*
+ * login.html
+ * ----------
+ * Es solo la parte visual (el formulario). Aunque acabe en .html, lo carga
+ * login.php con require, así que PHP SI ejecuta el codigo PHP de este archivo.
+ * Por eso puede usar $error, $usernameRecordado y $_SESSION['csrf'].
+ * (Si abrieras este archivo directamente en el navegador, no funcionaria.)
+ * Los comentarios de PHP no llegan al navegador, a diferencia de los
+ * comentarios HTML que cualquiera puede ver con "Ver codigo fuente".
+ */
+?>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+</head>
+<body>
+    <h1>Login</h1>
+
+    <?php /* Si $error tiene texto, se considera "true" y se muestra el mensaje en rojo. */ ?>
+    <?php if ($error): ?>
+        <div style="color: red;"><?php echo $error; ?></div>
+    <?php endif; ?>
+
+    <?php /* method="POST": los datos viajan en el cuerpo de la petición (no en la URL).
+             Sin action, el formulario se envía a esta misma página (login.php).
+             autocomplete="off" pide al navegador que no autorrellene los campos. */ ?>
+    <form method="POST" autocomplete="off">
+
+        <?php /* Token CSRF escondido: login.php lo compara con el de la sesión.
+                 El <?= es la forma corta de echo. */ ?>
+        <input type="hidden" name="csrf" value="<?= htmlspecialchars($_SESSION['csrf']) ?>">
+
+        <label>Usuario:
+            <?php /* El "name" es la clave con la que llega en $_POST['usuario'] */ ?>
+            <input
+                id="usuario"
+                name="usuario"
+                value="<?= htmlspecialchars($usernameRecordado) ?>"
+                autofocus>
+        </label>
+
+        <br>
+
+        <label>Contraseña:
+            <?php /* name="contrasena" (sin ñ) debe coincidir con $_POST['contrasena'] de login.php */ ?>
+            <input
+                type="password"
+                name="contrasena">
+        </label>
+        <button>Entrar</button>
+    </form>
+</body>
+</html>

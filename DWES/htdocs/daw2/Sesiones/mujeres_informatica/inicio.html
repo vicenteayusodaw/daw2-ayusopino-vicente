@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mujeres en la Informática</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<header>
+    <h1>Mujeres en la Informática</h1>
+    <p>Conoce a las mujeres que han contribuido al mundo de la informática.</p>
+    <nav>
+        <?php if (isset($_SESSION['usuario'])): ?>
+            <span>Sesión: <?= htmlspecialchars($_SESSION['usuario']) ?></span>
+            <?php if ($_SESSION['usuario'] === 'invitado'): ?>
+                <a href="login/login.php">Iniciar sesión</a>
+            <?php else: ?>
+                <a href="login/logout.php">Cerrar sesión</a>
+            <?php endif; ?>
+        <?php else: ?>
+            <a href="login/login.php">Iniciar sesión</a>
+        <?php endif; ?>
+    </nav>
+</header>
+
+<main>
+    <!-- Formulario para buscar por nombre o por aportacion. -->
+    <form class="busqueda" method="GET" action="inicio.php">
+        <label for="buscar">Buscar publicaciones</label>
+        <div class="fila-busqueda">
+            <input id="buscar" type="search" name="buscar" value="<?= htmlspecialchars($busqueda) ?>" placeholder="Nombre o aportación">
+            <button type="submit">Buscar</button>
+            <a class="boton-secundario" href="inicio.php">Ver todas</a>
+        </div>
+    </form>
+
+    <?php if (!empty($error)): ?>
+        <p class="error"><?= htmlspecialchars($error) ?></p>
+    <?php endif; ?>
+
+    <!-- Este formulario solo aparece cuando ha iniciado sesion un usuario registrado. -->
+    <?php if (isset($_SESSION['usuario']) && $_SESSION['usuario'] !== 'invitado'): ?>
+        <section class="panel">
+            <h2><?= $editar ? 'Modificar publicación' : 'Añadir una publicación' ?></h2>
+            <form method="POST" enctype="multipart/form-data" action="inicio.php">
+                <input type="hidden" name="accion" value="<?= $editar ? 'modificar' : 'publicar' ?>">
+                <?php if ($editar): ?><input type="hidden" name="id" value="<?= htmlspecialchars($editar['id']) ?>"><?php endif; ?>
+                <label>Nombre completo de la mujer
+                    <input type="text" name="nombre" required value="<?= htmlspecialchars($editar['nombre'] ?? '') ?>">
+                </label>
+                <label>Descripción de sus aportaciones a la informática
+                    <textarea name="aportacion" required><?= htmlspecialchars($editar['aportacion'] ?? '') ?></textarea>
+                </label>
+                <label>Fotografía <?= $editar ? '(opcional si quieres mantener la actual)' : '' ?>
+                    <input type="file" name="imagen" accept="image/jpeg,image/png,image/webp" <?= $editar ? '' : 'required' ?>>
+                </label>
+                <button type="submit"><?= $editar ? 'Guardar cambios' : 'Publicar' ?></button>
+                <?php if ($editar): ?><a class="boton-secundario" href="inicio.php">Cancelar</a><?php endif; ?>
+            </form>
+        </section>
+    <?php endif; ?>
+
+    <!-- Si se ha elegido una publicacion, mostramos su descripcion y sus comentarios. -->
+    <?php if ($publicacion): ?>
+        <section class="panel detalle">
+            <a href="inicio.php">← Volver a las publicaciones</a>
+            <h2><?= htmlspecialchars($publicacion['nombre']) ?></h2>
+            <p><?= htmlspecialchars($publicacion['aportacion']) ?></p>
+            <p class="autor">Publicada por <?= htmlspecialchars($publicacion['autor'] ?? 'Usuario') ?></p>
+
+            <?php if (isset($_SESSION['usuario']) && $_SESSION['usuario'] !== 'invitado'): ?>
+                <?php if (($publicacion['autor'] ?? '') === $_SESSION['usuario']): ?>
+                    <a class="boton-secundario" href="inicio.php?editar=<?= urlencode($publicacion['id']) ?>">Modificar</a>
+                <?php endif; ?>
+                <h3>Deja un comentario</h3>
+                <form method="POST" action="inicio.php">
+                    <input type="hidden" name="accion" value="comentar">
+                    <input type="hidden" name="id" value="<?= htmlspecialchars($publicacion['id']) ?>">
+                    <textarea name="comentario" required placeholder="Escribe tu comentario"></textarea>
+                    <button type="submit">Comentar</button>
+                </form>
+            <?php else: ?>
+                <p class="aviso">Inicia sesión para comentar las publicaciones.</p>
+            <?php endif; ?>
+
+            <h3>Comentarios</h3>
+            <?php if (empty($publicacion['comentarios'])): ?>
+                <p>Todavía no hay comentarios.</p>
+            <?php else: ?>
+                <?php foreach ($publicacion['comentarios'] as $comentario): ?>
+                    <p class="comentario"><strong><?= htmlspecialchars($comentario['usuario']) ?>:</strong> <?= htmlspecialchars($comentario['texto']) ?></p>
+                <?php endforeach; ?>
+            <?php endif; ?>
+        </section>
+    <?php else: ?>
+        <!-- Si no estamos viendo un detalle, mostramos el listado de publicaciones. -->
+        <section>
+            <h2>Publicaciones</h2>
+            <?php if (empty($mujeresFiltradas)): ?>
+                <p>No hay publicaciones que mostrar.</p>
+            <?php else: ?>
+                <div class="publicaciones">
+                    <?php foreach ($mujeresFiltradas as $mujer): ?>
+                        <article class="publicacion">
+                            <div>
+                                <h3><?= htmlspecialchars($mujer['nombre']) ?></h3>
+                                <p><?= htmlspecialchars($mujer['aportacion']) ?></p>
+                                <a href="inicio.php?ver=<?= urlencode($mujer['id']) ?>">Consultar publicación</a>
+                                <?php if (isset($_SESSION['usuario']) && $_SESSION['usuario'] !== 'invitado' && ($mujer['autor'] ?? '') === $_SESSION['usuario']): ?>
+                                    <a href="inicio.php?editar=<?= urlencode($mujer['id']) ?>">Modificar</a>
+                                    <form class="form-borrar" method="POST" action="inicio.php" onsubmit="return confirm('¿Quieres borrar esta publicación?');">
+                                        <input type="hidden" name="accion" value="borrar">
+                                        <input type="hidden" name="id" value="<?= htmlspecialchars($mujer['id']) ?>">
+                                        <button class="boton-borrar" type="submit">Borrar</button>
+                                    </form>
+                                <?php endif; ?>
+                            </div>
+                        </article>
+                    <?php endforeach; ?>
+                </div>
+            <?php endif; ?>
+        </section>
+    <?php endif; ?>
+</main>
+<footer>Portal Mujeres en la Informática</footer>
+</body>
+</html>

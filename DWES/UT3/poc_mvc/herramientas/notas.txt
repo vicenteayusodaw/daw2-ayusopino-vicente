@@ -1,0 +1,2 @@
+Crear la documentacion:
+C:\xampp\php\php.exe .\herramientas\phpDocumentor.phar run -d . -t docs/api

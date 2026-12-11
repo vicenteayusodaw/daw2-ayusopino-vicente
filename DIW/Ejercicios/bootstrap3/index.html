@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Startup</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#inicio">Startup</a>
+
+            <div class="d-flex gap-3">
+                <a class="text-white text-decoration-none" href="#inicio">Inicio</a>
+                <a class="text-white text-decoration-none" href="#caracteristicas">Características</a>
+                <a class="text-white text-decoration-none" href="#precios">Precios</a>
+                <a class="text-white text-decoration-none" href="#contacto">Contacto</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+
+        <div id="inicio" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+
+                <div class="carousel-item active">
+                    <div class="bg-secondary text-white text-center p-5">
+                        <h1>Bienvenido a Startup</h1>
+                        <p>Soluciones para tu negocio.</p>
+                        <a href="#caracteristicas" class="btn btn-primary">
+                            Descubre Más
+                        </a>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <div class="bg-secondary text-white text-center p-5">
+                        <h2>Innovación y seguridad</h2>
+                        <p>Te ayudamos a desarrollar tus ideas.</p>
+                        <a href="#caracteristicas" class="btn btn-primary">
+                            Más información
+                        </a>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <div class="bg-secondary text-white text-center p-5">
+                        <h2>Crece con nosotros</h2>
+                        <p>Tenemos un plan para cada proyecto.</p>
+                        <a href="#precios" class="btn btn-primary">
+                            Ver precios
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <button class="carousel-control-prev" type="button"
+                    data-bs-target="#inicio" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+                <span class="visually-hidden">Anterior</span>
+            </button>
+
+            <button class="carousel-control-next" type="button"
+                    data-bs-target="#inicio" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+                <span class="visually-hidden">Siguiente</span>
+            </button>
+        </div>
+
+        <section id="caracteristicas" class="container my-5">
+            <div class="row g-3 text-center">
+
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h2 class="h5">Innovación</h2>
+                            <p>Soluciones creativas y adaptadas a tus necesidades.</p>
+                            <a href="#contacto" class="btn btn-outline-primary btn-sm">
+                                Más información
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h2 class="h5">Seguridad</h2>
+                            <p>Protección total para tus datos y sistemas.</p>
+                            <a href="#contacto" class="btn btn-outline-primary btn-sm">
+                                Más información
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h2 class="h5">Crecimiento</h2>
+                            <p>Estrategias que impulsan el crecimiento de tu negocio.</p>
+                            <a href="#contacto" class="btn btn-outline-primary btn-sm">
+                                Más información
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="precios" class="container my-5">
+            <div class="row g-3 text-center">
+
+                <div class="col-md-6">
+                    <div class="card border-primary">
+                        <div class="card-header">Básico</div>
+                        <div class="card-body">
+                            <h2 class="h5">$9.99/mes</h2>
+                            <p>Ideal para proyectos pequeños.</p>
+                            <p>5 proyectos<br>Soporte básico</p>
+                            <a href="#contacto" class="btn btn-primary btn-sm">
+                                Suscribirse
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="card border-primary">
+                        <div class="card-header">Pro</div>
+                        <div class="card-body">
+                            <h2 class="h5">$19.99/mes</h2>
+                            <p>Para profesionales con mayores necesidades.</p>
+                            <p>20 proyectos<br>Soporte prioritario</p>
+                            <a href="#contacto" class="btn btn-danger btn-sm">
+                                Suscribirse
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="card border-primary">
+                        <div class="card-header">Premium</div>
+                        <div class="card-body">
+                            <h2 class="h5">$29.99/mes</h2>
+                            <p>Para empresas y grandes proyectos.</p>
+                            <p>Proyectos ilimitados<br>Soporte 24/7</p>
+                            <a href="#contacto" class="btn btn-success btn-sm">
+                                Suscribirse
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="contacto" class="container my-5">
+            <h2 class="text-center mb-4">Contáctanos</h2>
+
+            <form>
+                <div class="mb-3">
+                    <label for="nombre" class="form-label">Nombre</label>
+                    <input type="text" id="nombre" class="form-control" required>
+                </div>
+
+                <div class="mb-3">
+                    <label for="correo" class="form-label">Correo Electrónico</label>
+                    <input type="email" id="correo" class="form-control" required>
+                </div>
+
+                <div class="mb-3">
+                    <label for="mensaje" class="form-label">Mensaje</label>
+                    <textarea id="mensaje" class="form-control" rows="3" required></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-sm">Enviar</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer class="bg-dark text-white text-center p-3">
+        <p class="mb-0">
+            © 2026 Vicente Ayuso Pino. Todos los derechos reservados.
+        </p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

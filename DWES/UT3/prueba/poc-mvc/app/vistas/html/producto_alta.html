@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang=es>
+<head>
+    <meta charset=UTF-8 />
+    <meta name=viewport content='width=device-width, initial-scale=1.0' />
+    <title>Producto</title>
+    <link rel=stylesheet href=./css/inicio.css />
+</head>
+<body>
+    <div>
+        <h1>Producto</h1>
+		<form action=producto method=POST >
+			<input type=hidden name=csrf_token value=<?php echo htmlspecialchars($token); ?> />
+			<label>Nombre*: 
+				<input name=nombre />
+			</label>
+			<br />
+			<label>Precio* (€): 
+				<input type=number name=precio step=0.01 />
+			</label>
+			<br />
+			<button name=alta>Alta</button>
+		</form>
+    </div>
+</body>
+</html>

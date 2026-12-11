@@ -1,0 +1,54 @@
+{
+    "productos": [
+        {
+            "id": 1,
+            "nombre": "Varita de Sa\u00faco Legendaria",
+            "precio": 89.99,
+            "descripcion": "Varita de madera de sa\u00faco de 38 cm con n\u00facleo de pelo de cola de f\u00e9nix. Ideal para hechizos de protecci\u00f3n y transmutaci\u00f3n avanzada.",
+            "categoria": "Varitas",
+            "stock": 12,
+            "material": "Madera de sa\u00faco y pluma de f\u00e9nix",
+            "nivel_magia": "Avanzado"
+        },
+        {
+            "id": 2,
+            "nombre": "Bola de Cristal de Adivinaci\u00f3n",
+            "precio": 45.5,
+            "descripcion": "Bola de cristal natural de 10 cm de di\u00e1metro montada sobre base de \u00e9bano. Permite visualizar el futuro y detectar energ\u00edas ocultas.",
+            "categoria": "Adivinaci\u00f3n",
+            "stock": 8,
+            "material": "Cristal de cuarzo y \u00e9bano",
+            "nivel_magia": "Intermedio"
+        },
+        {
+            "id": 3,
+            "nombre": "Poci\u00f3n de Invisibilidad Temporal",
+            "precio": 120,
+            "descripcion": "Frasco de 250 ml de poci\u00f3n que otorga invisibilidad durante 30 minutos. Sabor a menta con un toque de luna llena embotellada.",
+            "categoria": "Pociones",
+            "stock": 5,
+            "material": "Extracto de camale\u00f3n, polvo de luna y menta",
+            "nivel_magia": "Avanzado"
+        },
+        {
+            "id": 4,
+            "nombre": "Grimorio de Hechizos Elementales",
+            "precio": 67.75,
+            "descripcion": "Libro encuadernado en piel de drag\u00f3n con 300 hechizos de fuego, agua, tierra y aire. Incluye ilustraciones animadas y p\u00e1ginas autocompletables.",
+            "categoria": "Libros",
+            "stock": 15,
+            "material": "Piel de drag\u00f3n y pergamino encantado",
+            "nivel_magia": "Todos los niveles"
+        },
+        {
+            "id": 5,
+            "nombre": "Amuleto del Ojo de Serpiente",
+            "precio": 55.25,
+            "descripcion": "Colgante de plata con un ojo de serpiente petrificado que otorga protecci\u00f3n contra maldiciones y mejora la intuici\u00f3n del portador.",
+            "categoria": "Amuletos",
+            "stock": 20,
+            "material": "Plata esterlina y ojo de serpiente",
+            "nivel_magia": "Principiante"
+        }
+    ]
+}

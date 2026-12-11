@@ -1,0 +1,11 @@
+{
+    "usuarios": [
+    {
+        "usuario": "ana",
+        "contraseña": "$2y$10$OIVSwHM0JdKjpikpEi652.CWYv4mJHBVZzERMcFAZnIaWK1gKZdx2"
+    },
+    {
+        "usuario": "blas",
+        "contraseña": "$2y$10$ntQFdybGDnveE5W4OvgoWOjN5wDnLtdXwMpeJZudE13arBmDhd40y"
+    }
+]}

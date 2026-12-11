@@ -1,0 +1,75 @@
+/* Estilos del portal Mujeres en la Informática */
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    background: #f5f2fa;
+    color: #30283b;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+header {
+    padding: 30px 20px;
+    color: white;
+    text-align: center;
+    background: #60418b;
+}
+header h1 { margin: 0; font-size: 2rem; }
+header p { margin: 6px 0 14px; }
+nav { display: flex; justify-content: center; align-items: center; gap: 18px; flex-wrap: wrap; }
+nav a { color: white; }
+main { width: min(100% - 32px, 950px); margin: 28px auto; }
+h2, h3 { color: #60418b; }
+.busqueda, .panel, .publicacion {
+    padding: 22px;
+    margin-bottom: 22px;
+    background: white;
+    border: 1px solid #e4dced;
+    border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(45, 29, 65, .06);
+}
+.fila-busqueda { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+label { display: block; margin: 12px 0; font-weight: bold; }
+input:not([type="hidden"]), textarea {
+    display: block;
+    width: 100%;
+    margin-top: 6px;
+    padding: 11px;
+    border: 1px solid #cfc5dc;
+    border-radius: 7px;
+    font: inherit;
+    background: white;
+}
+textarea { min-height: 110px; resize: vertical; }
+button, .boton-secundario {
+    display: inline-block;
+    padding: 10px 16px;
+    border: 0;
+    border-radius: 7px;
+    background: #67449a;
+    color: white;
+    font: inherit;
+    text-decoration: none;
+    cursor: pointer;
+}
+button:hover, .boton-secundario:hover { background: #4e3277; color: white; }
+a { color: #67449a; font-weight: bold; }
+.publicaciones { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; }
+.publicacion { display: block; margin: 0; }
+
+.publicacion h3 { margin-top: 0; }
+.form-borrar { display: inline-block; margin-left: 8px; }
+.boton-borrar { background: #a73549; padding: 6px 11px; }
+.boton-borrar:hover { background: #812638; }
+
+
+.autor, .aviso { color: #756b80; font-size: .95rem; }
+.comentario { padding: 10px 13px; background: #f5f2fa; border-radius: 7px; }
+.error { padding: 12px; color: #922b3d; background: #ffecef; border-radius: 7px; }
+.login-contenedor { max-width: 460px; margin: 70px auto; padding: 25px; background: white; border-radius: 12px; box-shadow: 0 4px 18px rgba(45,29,65,.1); }
+.login-contenedor h1 { color: #60418b; text-align: center; }
+.login-contenedor button { margin: 8px 6px 8px 0; }
+footer { padding: 22px; color: #756b80; text-align: center; }
+@media (max-width: 600px) {
+    .fila-busqueda > * { width: 100%; }
+    .login-contenedor { margin: 25px 16px; }
+}

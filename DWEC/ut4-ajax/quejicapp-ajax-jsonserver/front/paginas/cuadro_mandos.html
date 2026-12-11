@@ -1,0 +1,48 @@
+<section id="panel">
+    <!-- presentación del panel -->
+    <div class="panel-intro">
+        <p class="ceja">QUEJICAPP / INICIO</p>
+        <h1 class="h2 mb-2">Panel principal</h1>
+        <p>Consulta el estado de las quejas y gestiona los usuarios desde un mismo lugar.</p>
+    </div>
+    <div id="aviso" class="alert alert-warning" role="alert" hidden></div>
+    <!-- indicadores obtenidos del servidor -->
+    <div class="row g-3 mb-4">
+        <div class="col-md-4"><div class="card card-body h-100">
+            <div class="d-flex justify-content-between align-items-center"><h2 class="indicador-titulo mb-0">Quejas registradas</h2><span class="indicador-icono" aria-hidden="true">#</span></div>
+            <p id="totalQuejas" class="indicador">—</p><a href="#quejas" data-pagina="quejas">Gestionar quejas</a>
+        </div></div>
+        <div class="col-md-4"><div class="card card-body h-100">
+            <div class="d-flex justify-content-between align-items-center"><h2 class="indicador-titulo mb-0">Quejas resueltas</h2><span class="indicador-icono verde" aria-hidden="true">✓</span></div>
+            <p id="totalResueltas" class="indicador">—</p><a href="#quejas-prioridad" data-pagina="quejas-prioridad">Consultar prioridades</a>
+        </div></div>
+        <div class="col-md-4"><div class="card card-body h-100">
+            <div class="d-flex justify-content-between align-items-center"><h2 class="indicador-titulo mb-0">Usuarios registrados</h2><span class="indicador-icono violeta" aria-hidden="true">U</span></div>
+            <p id="totalUsuarios" class="indicador">—</p><a href="#usuarios" data-pagina="usuarios">Gestionar usuarios</a>
+        </div></div>
+    </div>
+    <!-- gráfica: cada barra representa el porcentaje del total de quejas -->
+    <div class="row g-3">
+        <div class="col-xl-8">
+            <div class="card card-body h-100">
+                <h2 class="h5">Quejas por estado</h2>
+                <p class="text-secondary mb-0">Distribución de las quejas registradas.</p>
+                <div id="grafica">
+                    <div class="grafica-fila"><div class="grafica-etiqueta"><span>Pendientes</span><span id="cantidad-pendiente">—</span></div><div class="grafica-fondo"><div id="barra-pendiente" class="grafica-barra barra-pendiente"></div></div></div>
+                    <div class="grafica-fila"><div class="grafica-etiqueta"><span>En revisión</span><span id="cantidad-revision">—</span></div><div class="grafica-fondo"><div id="barra-revision" class="grafica-barra barra-revision"></div></div></div>
+                    <div class="grafica-fila"><div class="grafica-etiqueta"><span>En progreso</span><span id="cantidad-progreso">—</span></div><div class="grafica-fondo"><div id="barra-progreso" class="grafica-barra barra-progreso"></div></div></div>
+                    <div class="grafica-fila"><div class="grafica-etiqueta"><span>Resueltas</span><span id="cantidad-resuelta">—</span></div><div class="grafica-fondo"><div id="barra-resuelta" class="grafica-barra barra-resuelta"></div></div></div>
+                </div>
+            </div>
+        </div>
+        <div class="col-xl-4">
+            <div class="card card-body h-100">
+                <h2 class="h5">Accesos rápidos</h2>
+                <p class="text-secondary">Consulta y administra tus registros.</p>
+                <a class="btn btn-primary mb-2" href="#quejas" data-pagina="quejas">Gestionar quejas</a>
+                <a class="btn btn-outline-secondary mb-2" href="#usuarios" data-pagina="usuarios">Gestionar usuarios</a>
+                <a class="btn btn-outline-secondary" href="#quejas-prioridad" data-pagina="quejas-prioridad">Consultar prioridades</a>
+            </div>
+        </div>
+    </div>
+</section>

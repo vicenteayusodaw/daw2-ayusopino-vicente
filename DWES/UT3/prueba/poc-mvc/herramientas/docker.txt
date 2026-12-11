@@ -1,0 +1,13 @@
+Comandos útiles:
+- docker ps -a → Lista todos los contenedores, incluidos los parados.
+- docker start mi_contenedor → Arranca un contenedor parado.
+- docker stop mi_contenedor → Detiene un contenedor.
+- docker restart mi_contenedor → Reinicia un contenedor (lo detiene y vuelve a arrancar si estaba funcionando).
+- docker logs -f mi_contenedor → Muestra los registros del contenedor en tiempo real.
+- docker start -ai mi_contenedor → Arranca el contenedor y conecta la terminal a su proceso principal.
+- docker rm mi_contenedor → Elimina un contenedor parado.
+- docker run ...  → Crea un ejecuta un nuevo contenedor a partir de una imagen.
+Importante: docker start conserva la configuración y los datos existentes del contenedor. No crea uno nuevo.
+
+El contenedor de este proyecto es poc-mvc
+La imagen es dwes:poc_mvc

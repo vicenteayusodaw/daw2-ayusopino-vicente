@@ -1,0 +1,12 @@
+<section>
+        <h1 class="h3 mb-3">Usuarios por rol</h1>
+        <div id="mensaje" role="alert"></div>
+        <div class="col-sm-4 mb-3"><label for="filtro" class="form-label">Rol</label><select id="filtro" class="form-select"><option value="">Todos</option><option>Usuario</option><option>Administrador</option></select></div>
+        <!-- tabla de resultados: las filas se rellenan con jQuery -->
+        <div class="table-responsive tabla"><table class="table table-hover align-middle">
+            <thead class="table-light"><tr><th>ID</th><th>Nombre</th><th>Correo</th><th>Teléfono</th><th>Edad</th><th>Rol</th></tr></thead>
+            <tbody id="filas"></tbody>
+        </table></div>
+        <p id="total"></p>
+    
+</section>

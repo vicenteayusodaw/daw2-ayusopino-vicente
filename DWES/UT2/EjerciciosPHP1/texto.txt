@@ -1,0 +1,3 @@
+Este es un archivo de prueba.
+Estamos comprobando la lectura de archivos en PHP.
+Esta es la tercera línea del archivo.

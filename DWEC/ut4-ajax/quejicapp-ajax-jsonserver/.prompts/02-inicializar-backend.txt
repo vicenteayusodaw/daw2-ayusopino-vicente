@@ -1,0 +1,19 @@
+**CONTEXTO**
+
+Estamos desarrollando Quejicapp. Actualmente disponemos de una interfaz gráfica estática y el directorio back está vacío.
+
+**TAREA**
+
+1. Implementa el backend utilizando JSON Server.
+2. Crea el archivo back/db.json con las entidades usuarios y quejas.
+3. Cada queja tendrá los campos id, titulo, descripcion, categoria, prioridad, estado, fecha y usuarioId.
+4. Introduce 20 quejas ficticias y varios usuarios de prueba.
+5. Prepara las operaciones GET, POST, PUT y DELETE mediante JSON Server.
+6. Crea servidor.bat para arrancar el servidor en el puerto 3000.
+7. Utiliza una versión de JSON Server compatible con la configuración que se vaya a implementar. Fija y documenta esa versión.
+8. Documenta el proceso de instalación, arranque y las rutas disponibles en LEEME.md.
+9. No implementes todavía la autenticación JWT ni modifiques el frontend.
+
+Respeta AGENTS.md.
+
+Antes de tocar nada, muestra el plan de implementación y espera mi aprobación.
